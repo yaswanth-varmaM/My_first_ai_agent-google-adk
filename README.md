@@ -5,10 +5,10 @@ my 🤖first ai agent by using google-agent development kit
 🚀 Setting Up and Running Your First AI Agent with Google ADK
 Prerequisites:
 
-🖥️ VS Code installed.
-📂 A new file folder to house your project.
-Steps:
+*🖥️ VS Code installed.
+*📂 A new file folder to house your project.
 
+Steps=>
 1.Create Project Folder:
 
 * Firstly, create a new file folder on your system for your AI agent project.
